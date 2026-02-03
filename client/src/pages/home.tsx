@@ -38,7 +38,6 @@ export default function Home() {
       >
         <Card className="border-none shadow-2xl shadow-primary/10 overflow-hidden backdrop-blur-sm bg-white/80">
           <CardContent className="p-8 flex flex-col items-center text-center space-y-6">
-            
             <AnimatePresence mode="wait">
               {!isSubmitted ? (
                 <motion.div
@@ -70,9 +69,9 @@ export default function Home() {
                       onChange={(e) => setName(e.target.value)}
                       className="text-lg py-6 px-6 rounded-2xl border-2 focus-visible:ring-primary/20 transition-all bg-white"
                     />
-                    <Button 
+                    <Button
                       data-testid="button-submit"
-                      type="submit" 
+                      type="submit"
                       className="w-full text-lg font-bold py-6 rounded-2xl shadow-lg shadow-primary/20 hover:shadow-primary/40 hover:scale-[1.02] transition-all"
                       disabled={!name.trim()}
                     >
@@ -89,19 +88,19 @@ export default function Home() {
                   className="w-full space-y-8 py-8"
                 >
                   <div className="space-y-4">
-                    <h2 
+                    <h2
                       data-testid="text-greeting"
                       className="text-4xl font-extrabold text-primary leading-tight"
                     >
                       {greeting}
                     </h2>
                     <p className="text-muted-foreground text-lg">
-                      Hope you have a wonderful day!
+                      Great to meet you!
                     </p>
                   </div>
-                  
-                  <Button 
-                    variant="ghost" 
+
+                  <Button
+                    variant="ghost"
                     onClick={reset}
                     className="text-muted-foreground hover:text-primary hover:bg-primary/5 rounded-xl"
                   >
@@ -110,7 +109,6 @@ export default function Home() {
                 </motion.div>
               )}
             </AnimatePresence>
-
           </CardContent>
         </Card>
       </motion.div>
